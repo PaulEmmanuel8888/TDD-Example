@@ -8,5 +8,11 @@ Further specs:
 - A string must only use English words - punctuations and numbers are ignored.
 - Words must be lowercase
 
+## OICE
+
+- Output - Object
+- Input - String (It may be empty)
+- Constraints - Only a string
+- Edge - We might get this later
 
 Note: this regex: `/[^ ]+/g` can be used to split strings
