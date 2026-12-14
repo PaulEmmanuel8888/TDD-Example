@@ -2,6 +2,5 @@
   "main": "dictionary.js",
   "scripts": {
     "test": "jest --watchAll"
-  },
-  "type": "module"
+  }
 }
